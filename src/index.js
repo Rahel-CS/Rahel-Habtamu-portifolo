@@ -1,10 +1,15 @@
+function emailImage(){
+alert("Email: rahelhabtamu68@gmail.com")
+}
+let imageElement= document.querySelector("#email");
+imageElement.addEventListener("click", emailImage);
 
 
 
 
-nameElement= document.querySelector("#text");
+let nameElement= document.querySelector("#welcome");
 nameElement.innerHTML=
 new Typewriter('#typewriter', {
-  strings: 'RAHEL HABTAMU WAGAYE',
+  strings: 'welcome!',
   autoStart: true,
 });
