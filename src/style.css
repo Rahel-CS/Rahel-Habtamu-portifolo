@@ -15,6 +15,22 @@ body{
   }
 
   .container1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .welcoming {
+    max-width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .rich img {
+    width: 90%;
+    max-width: 300px;
+  }
+
   
 
   #email {
